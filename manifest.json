@@ -1,0 +1,919 @@
+{
+    "manifest_version": "1.0.23",
+    "title": "BlueHope",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kit.sociolib.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Program",
+            "screenshot": "screenshots\/program.jpg",
+            "source": "templates\/program.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/program\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Donate",
+            "screenshot": "screenshots\/donate.jpg",
+            "source": "templates\/donate.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/donate\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Certification",
+            "screenshot": "screenshots\/certification.jpg",
+            "source": "templates\/certification.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/certification\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/single-post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Donation - Metform",
+            "screenshot": "screenshots\/donation-metform.jpg",
+            "source": "templates\/donation-metform.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/donation-metform\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact - Metform",
+            "screenshot": "screenshots\/contact-metform.jpg",
+            "source": "templates\/contact-metform.json",
+            "preview_url": "https:\/\/kit.sociolib.com\/bluehope\/template-kit\/contact-metform\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "MetForm",
+            "version": "3.9.2",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.26.5",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.3.7",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "bluehopelogo.png",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/bluehopelogo.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 2038,
+            "dimensions": [
+                180,
+                53
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "bluehope-whale-conservation-012.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-012-800x450.webp",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 121560,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/waving-sea-water-0tykfPL2U7w"
+        },
+        {
+            "filename": "bluehope-whale-conservation-02.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/bluehope-whale-conservation-02-800x450.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/donate.json",
+                    "name": "Donate"
+                }
+            ],
+            "filesize": 38738,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/white-and-black-shark-in-water-WPXxp36tkHQ"
+        },
+        {
+            "filename": "bluehope-whale-conservation-scroll-trigger.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/bluehope-whale-conservation-scroll-trigger.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/donate.json",
+                    "name": "Donate"
+                }
+            ],
+            "filesize": 12868,
+            "dimensions": [
+                748,
+                748
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "bluehope-whale-conservation-06.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/bluehope-whale-conservation-06-800x565.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/donate.json",
+                    "name": "Donate"
+                },
+                {
+                    "source": "templates\/certification.json",
+                    "name": "Certification"
+                }
+            ],
+            "filesize": 77332,
+            "dimensions": [
+                1920,
+                1356
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "bluehope-whale-conservation-08.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/bluehope-whale-conservation-08.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 17090,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-humpback-whale-swims-beneath-the-surface-of-the-water-m3KT9kpfWdk"
+        },
+        {
+            "filename": "bluehope-whale-conservation-07.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/bluehope-whale-conservation-07.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 27130,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/two-black-whales-swimming-in-body-of-water-PO0UHx-5mHo"
+        },
+        {
+            "filename": "bluehope-whale-conservation-09.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/bluehope-whale-conservation-09.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 58648,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-group-of-dolphins-swimming-in-the-ocean-8FQJPAlNqoo"
+        },
+        {
+            "filename": "bluehope-whale-conservation-10.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-10.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/certification.json",
+                    "name": "Certification"
+                }
+            ],
+            "filesize": 29180,
+            "dimensions": [
+                686,
+                966
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/aerial-view-of-person-swimming-in-the-sea-sHGMUBA88Mc"
+        },
+        {
+            "filename": "bluehope-whale-conservation-013.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-013.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                },
+                {
+                    "source": "templates\/certification.json",
+                    "name": "Certification"
+                }
+            ],
+            "filesize": 49856,
+            "dimensions": [
+                686,
+                966
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/blue-whale-in-body-of-water-VziuvwpGatM"
+        },
+        {
+            "filename": "bluehope-whale-conservation-014.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-014.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                },
+                {
+                    "source": "templates\/certification.json",
+                    "name": "Certification"
+                }
+            ],
+            "filesize": 61632,
+            "dimensions": [
+                686,
+                966
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/gray-whale-M-dBzCRIzmk"
+        },
+        {
+            "filename": "bluehope-whale-conservation-15.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-15-800x649.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/certification.json",
+                    "name": "Certification"
+                }
+            ],
+            "filesize": 112906,
+            "dimensions": [
+                1460,
+                1184
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-whale-tail-flups-out-of-the-water-EC1-SmmXvn0"
+        },
+        {
+            "filename": "todd-cravens-lwACYK8ScmA-unsplash.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/todd-cravens-lwACYK8ScmA-unsplash-800x533.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 230944,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/blue-whale-on-sea-lwACYK8ScmA"
+        },
+        {
+            "filename": "bluehope-whale-conservation-020.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-020.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 5594,
+            "dimensions": [
+                327,
+                326
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "bluehope-whale-conservation-021.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-021.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 26798,
+            "dimensions": [
+                476,
+                344
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/black-whale-on-body-of-water-during-daytime-5U3pfzNEklQ"
+        },
+        {
+            "filename": "bluehope-whale-conservation-wave.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2024\/12\/bluehope-whale-conservation-wave-800x224.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                }
+            ],
+            "filesize": 49466,
+            "dimensions": [
+                1440,
+                404
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/water-drops-on-blue-surface-AANCLsb0sU0"
+        },
+        {
+            "filename": "bluehope-whale-conservation-023.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-023.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                }
+            ],
+            "filesize": 118808,
+            "dimensions": [
+                720,
+                1032
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/grey-dolphin-on-body-of-water-during-daytime-QnBrjY-nFUs"
+        },
+        {
+            "filename": "bluehope-whale-conservation-024.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-024.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                }
+            ],
+            "filesize": 70010,
+            "dimensions": [
+                720,
+                1032
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/gray-whale-M-dBzCRIzmk"
+        },
+        {
+            "filename": "bluehope-whale-conservation-025.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-025.webp",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                }
+            ],
+            "filesize": 87052,
+            "dimensions": [
+                720,
+                1032
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/photography-of-whale-t20pc32VbrU"
+        },
+        {
+            "filename": "bluehope-whale-conservation-026.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-026-800x450.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/donate.json",
+                    "name": "Donate"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 78608,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-humpback-whale-swims-beneath-the-surface-of-the-water-m3KT9kpfWdk"
+        },
+        {
+            "filename": "bluehope-whale-conservation-027s.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-027s.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 15078,
+            "dimensions": [
+                800,
+                568
+            ],
+            "image_source": "self_created",
+            "image_urls": ""
+        },
+        {
+            "filename": "bluehope-whale-conservation-028.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-028.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 38226,
+            "dimensions": [
+                800,
+                500
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-whale-tail-flups-out-of-the-water-EC1-SmmXvn0"
+        },
+        {
+            "filename": "bluehope-whale-conservation-030.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-030.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 56066,
+            "dimensions": [
+                800,
+                500
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/black-whale-on-body-of-water-during-daytime-5U3pfzNEklQ"
+        },
+        {
+            "filename": "bluehope-whale-conservation-029.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/01\/bluehope-whale-conservation-029.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 81578,
+            "dimensions": [
+                800,
+                500
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/a-group-of-dolphins-swimming-in-the-ocean-8FQJPAlNqoo"
+        },
+        {
+            "filename": "bluehope-whale-conservation-039.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/bluehope-whale-conservation-039.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/certification.json",
+                    "name": "Certification"
+                }
+            ],
+            "filesize": 14674,
+            "dimensions": [
+                450,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "bluehope-whale-conservation-038.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/bluehope-whale-conservation-038.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 10468,
+            "dimensions": [
+                450,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "bluehope-whale-conservation-037.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/bluehope-whale-conservation-037.webp",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/certification.json",
+                    "name": "Certification"
+                }
+            ],
+            "filesize": 17180,
+            "dimensions": [
+                450,
+                600
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "close-up-view-of-a-whale-s-tail-emerging-from-the-2025-02-11-19-09-33-utc.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/close-up-view-of-a-whale-s-tail-emerging-from-the-2025-02-11-19-09-33-utc-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                }
+            ],
+            "filesize": 100382,
+            "dimensions": [
+                1920,
+                960
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "humpback-whale-megaptera-novaeangliae-in-the-wat-2024-06-27-21-28-21-utc.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/humpback-whale-megaptera-novaeangliae-in-the-wat-2024-06-27-21-28-21-utc.webp",
+            "templates": [
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 46902,
+            "dimensions": [
+                800,
+                533
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "top-view-of-whale-figure-made-from-rubber-gloves-2024-11-18-07-10-06-utc.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/top-view-of-whale-figure-made-from-rubber-gloves-2024-11-18-07-10-06-utc.webp",
+            "templates": [
+                {
+                    "source": "templates\/program.json",
+                    "name": "Program"
+                }
+            ],
+            "filesize": 23624,
+            "dimensions": [
+                800,
+                533
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "whale-man-1.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/whale-man-1.webp",
+            "templates": [
+                {
+                    "source": "templates\/donate.json",
+                    "name": "Donate"
+                }
+            ],
+            "filesize": 6440,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "whale-man-2.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/whale-man-2.webp",
+            "templates": [
+                {
+                    "source": "templates\/donate.json",
+                    "name": "Donate"
+                }
+            ],
+            "filesize": 7738,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "whale-man-3.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/whale-man-3.webp",
+            "templates": [
+                {
+                    "source": "templates\/donate.json",
+                    "name": "Donate"
+                }
+            ],
+            "filesize": 5762,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "iswanto-arif-VziuvwpGatM-unsplash.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/iswanto-arif-VziuvwpGatM-unsplash-800x400.webp",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 109640,
+            "dimensions": [
+                1920,
+                960
+            ],
+            "image_source": "cc0",
+            "image_urls": "https:\/\/unsplash.com\/photos\/blue-whale-in-body-of-water-VziuvwpGatM"
+        },
+        {
+            "filename": "humpback-whale-breaches-with-water-trails-during.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/humpback-whale-breaches-with-water-trails-during.webp",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 32584,
+            "dimensions": [
+                600,
+                400
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        },
+        {
+            "filename": "close-up-view-of-a-whale-s-tail-emerging-from-the.webp",
+            "thumbnail_url": "https:\/\/kit.sociolib.com\/bluehope\/wp-content\/uploads\/sites\/22\/2025\/02\/close-up-view-of-a-whale-s-tail-emerging-from-the.webp",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 19242,
+            "dimensions": [
+                600,
+                400
+            ],
+            "image_source": "envato_elements",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/7C4L5R3DJF"
+        }
+    ]
+}
